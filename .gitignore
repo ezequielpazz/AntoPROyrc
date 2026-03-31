@@ -1,0 +1,23 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+
+# Node (por si acaso)
+node_modules/
+
+# Archivos sensibles
+.env
+*.key
+
+# Claude local config
+.claude/
+
+# Archivos locales que no van al repo
+"PRECIOS Y PAQUETES.txt"
+"SET PASSWORD FOR 'root'@'localhost'.txt"
+"bot para web.txt"
